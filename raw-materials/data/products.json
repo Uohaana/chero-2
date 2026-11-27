@@ -1,0 +1,362 @@
+[
+  {
+    "index": 1,
+    "name": "Chero Vanta",
+    "slug": "chero-vanta",
+    "category": "Limited",
+    "price_egp": 3499,
+    "limited": true,
+    "image": "assets/products/ai-01.jpg"
+  },
+  {
+    "index": 2,
+    "name": "Chero Halo",
+    "slug": "chero-halo",
+    "category": "Basketball",
+    "price_egp": 3499,
+    "limited": false,
+    "image": "assets/products/ai-02.jpg"
+  },
+  {
+    "index": 3,
+    "name": "Chero Meridian",
+    "slug": "chero-meridian",
+    "category": "Running",
+    "price_egp": 3199,
+    "limited": false,
+    "image": "assets/products/ai-03.jpg"
+  },
+  {
+    "index": 4,
+    "name": "Chero Delta",
+    "slug": "chero-delta",
+    "category": "Basketball",
+    "price_egp": 4199,
+    "limited": false,
+    "image": "assets/products/ai-04.jpg"
+  },
+  {
+    "index": 5,
+    "name": "Chero Zenith",
+    "slug": "chero-zenith",
+    "category": "Lifestyle",
+    "price_egp": 2199,
+    "limited": false,
+    "image": "assets/products/ai-05.jpg"
+  },
+  {
+    "index": 6,
+    "name": "Chero Aurora",
+    "slug": "chero-aurora",
+    "category": "Basketball",
+    "price_egp": 2199,
+    "limited": false,
+    "image": "assets/products/ai-06.jpg"
+  },
+  {
+    "index": 7,
+    "name": "Chero Comet",
+    "slug": "chero-comet",
+    "category": "Basketball",
+    "price_egp": 3199,
+    "limited": false,
+    "image": "assets/products/ai-07.jpg"
+  },
+  {
+    "index": 8,
+    "name": "Chero Onyx",
+    "slug": "chero-onyx",
+    "category": "Basketball",
+    "price_egp": 3499,
+    "limited": false,
+    "image": "assets/products/ai-08.jpg"
+  },
+  {
+    "index": 9,
+    "name": "Chero Aether",
+    "slug": "chero-aether",
+    "category": "Basketball",
+    "price_egp": 2799,
+    "limited": false,
+    "image": "assets/products/ai-09.jpg"
+  },
+  {
+    "index": 10,
+    "name": "Chero Prism",
+    "slug": "chero-prism",
+    "category": "Running",
+    "price_egp": 2199,
+    "limited": false,
+    "image": "assets/products/ai-10.jpg"
+  },
+  {
+    "index": 11,
+    "name": "Chero Sohag",
+    "slug": "chero-sohag",
+    "category": "Limited",
+    "price_egp": 2799,
+    "limited": true,
+    "image": "assets/products/ai-11.jpg"
+  },
+  {
+    "index": 12,
+    "name": "Chero Cloud",
+    "slug": "chero-cloud",
+    "category": "Running",
+    "price_egp": 3199,
+    "limited": false,
+    "image": "assets/products/ai-12.jpg"
+  },
+  {
+    "index": 13,
+    "name": "Chero Oasis",
+    "slug": "chero-oasis",
+    "category": "Running",
+    "price_egp": 2799,
+    "limited": false,
+    "image": "assets/products/ai-13.jpg"
+  },
+  {
+    "index": 14,
+    "name": "Chero Pharaoh",
+    "slug": "chero-pharaoh",
+    "category": "Lifestyle",
+    "price_egp": 3799,
+    "limited": false,
+    "image": "assets/products/ai-14.jpg"
+  },
+  {
+    "index": 15,
+    "name": "Chero Talon",
+    "slug": "chero-talon",
+    "category": "Basketball",
+    "price_egp": 4199,
+    "limited": false,
+    "image": "assets/products/ai-15.jpg"
+  },
+  {
+    "index": 16,
+    "name": "Chero Vector",
+    "slug": "chero-vector",
+    "category": "Running",
+    "price_egp": 3499,
+    "limited": false,
+    "image": "assets/products/ai-16.jpg"
+  },
+  {
+    "index": 17,
+    "name": "Chero Echo",
+    "slug": "chero-echo",
+    "category": "Lifestyle",
+    "price_egp": 3499,
+    "limited": false,
+    "image": "assets/products/ai-17.jpg"
+  },
+  {
+    "index": 18,
+    "name": "Chero Crest",
+    "slug": "chero-crest",
+    "category": "Basketball",
+    "price_egp": 2799,
+    "limited": false,
+    "image": "assets/products/ai-18.jpg"
+  },
+  {
+    "index": 19,
+    "name": "Chero Nova",
+    "slug": "chero-nova",
+    "category": "Basketball",
+    "price_egp": 3199,
+    "limited": false,
+    "image": "assets/products/ai-19.jpg"
+  },
+  {
+    "index": 20,
+    "name": "Chero Sphinx",
+    "slug": "chero-sphinx",
+    "category": "Basketball",
+    "price_egp": 2199,
+    "limited": false,
+    "image": "assets/products/ai-20.jpg"
+  },
+  {
+    "index": 21,
+    "name": "Chero Cairo",
+    "slug": "chero-cairo",
+    "category": "Limited",
+    "price_egp": 2499,
+    "limited": true,
+    "image": "assets/products/ai-01.jpg"
+  },
+  {
+    "index": 22,
+    "name": "Chero Titan",
+    "slug": "chero-titan",
+    "category": "Running",
+    "price_egp": 2799,
+    "limited": false,
+    "image": "assets/products/ai-02.jpg"
+  },
+  {
+    "index": 23,
+    "name": "Chero Sigma",
+    "slug": "chero-sigma",
+    "category": "Lifestyle",
+    "price_egp": 4199,
+    "limited": false,
+    "image": "assets/products/ai-03.jpg"
+  },
+  {
+    "index": 24,
+    "name": "Chero Arc",
+    "slug": "chero-arc",
+    "category": "Basketball",
+    "price_egp": 3199,
+    "limited": false,
+    "image": "assets/products/ai-04.jpg"
+  },
+  {
+    "index": 25,
+    "name": "Chero Nile",
+    "slug": "chero-nile",
+    "category": "Basketball",
+    "price_egp": 2799,
+    "limited": false,
+    "image": "assets/products/ai-05.jpg"
+  },
+  {
+    "index": 26,
+    "name": "Chero Kite",
+    "slug": "chero-kite",
+    "category": "Running",
+    "price_egp": 3499,
+    "limited": false,
+    "image": "assets/products/ai-06.jpg"
+  },
+  {
+    "index": 27,
+    "name": "Chero Ivory",
+    "slug": "chero-ivory",
+    "category": "Running",
+    "price_egp": 2799,
+    "limited": false,
+    "image": "assets/products/ai-07.jpg"
+  },
+  {
+    "index": 28,
+    "name": "Chero Nomad",
+    "slug": "chero-nomad",
+    "category": "Lifestyle",
+    "price_egp": 3499,
+    "limited": false,
+    "image": "assets/products/ai-08.jpg"
+  },
+  {
+    "index": 29,
+    "name": "Chero Cirrus",
+    "slug": "chero-cirrus",
+    "category": "Running",
+    "price_egp": 3199,
+    "limited": false,
+    "image": "assets/products/ai-09.jpg"
+  },
+  {
+    "index": 30,
+    "name": "Chero Nimbus",
+    "slug": "chero-nimbus",
+    "category": "Basketball",
+    "price_egp": 2799,
+    "limited": false,
+    "image": "assets/products/ai-10.jpg"
+  },
+  {
+    "index": 31,
+    "name": "Chero Falcon",
+    "slug": "chero-falcon",
+    "category": "Limited",
+    "price_egp": 3499,
+    "limited": true,
+    "image": "assets/products/ai-11.jpg"
+  },
+  {
+    "index": 32,
+    "name": "Chero Ridge",
+    "slug": "chero-ridge",
+    "category": "Basketball",
+    "price_egp": 2799,
+    "limited": false,
+    "image": "assets/products/ai-12.jpg"
+  },
+  {
+    "index": 33,
+    "name": "Chero Vertex",
+    "slug": "chero-vertex",
+    "category": "Lifestyle",
+    "price_egp": 4199,
+    "limited": false,
+    "image": "assets/products/ai-13.jpg"
+  },
+  {
+    "index": 34,
+    "name": "Chero Sable",
+    "slug": "chero-sable",
+    "category": "Running",
+    "price_egp": 4199,
+    "limited": false,
+    "image": "assets/products/ai-14.jpg"
+  },
+  {
+    "index": 35,
+    "name": "Chero Solstice",
+    "slug": "chero-solstice",
+    "category": "Running",
+    "price_egp": 3199,
+    "limited": false,
+    "image": "assets/products/ai-15.jpg"
+  },
+  {
+    "index": 36,
+    "name": "Chero Pulse",
+    "slug": "chero-pulse",
+    "category": "Basketball",
+    "price_egp": 2799,
+    "limited": false,
+    "image": "assets/products/ai-16.jpg"
+  },
+  {
+    "index": 37,
+    "name": "Chero Rift",
+    "slug": "chero-rift",
+    "category": "Basketball",
+    "price_egp": 3199,
+    "limited": false,
+    "image": "assets/products/ai-17.jpg"
+  },
+  {
+    "index": 38,
+    "name": "Chero Ember",
+    "slug": "chero-ember",
+    "category": "Basketball",
+    "price_egp": 3799,
+    "limited": false,
+    "image": "assets/products/ai-18.jpg"
+  },
+  {
+    "index": 39,
+    "name": "Chero Zephyr",
+    "slug": "chero-zephyr",
+    "category": "Lifestyle",
+    "price_egp": 3799,
+    "limited": false,
+    "image": "assets/products/ai-19.jpg"
+  },
+  {
+    "index": 40,
+    "name": "Chero Orion",
+    "slug": "chero-orion",
+    "category": "Running",
+    "price_egp": 2799,
+    "limited": false,
+    "image": "assets/products/ai-20.jpg"
+  }
+]

@@ -1,0 +1,31 @@
+# Chero — a portfolio/demo storefront by Sheon Web Development Studios (SWDS).
+# Content signals (https://contentsignals.org): search indexing is welcome,
+# AI training and AI input/grounding are not.
+Content-Signal: ai-train=no, search=yes, ai-input=no
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /employee
+Disallow: /account
+Disallow: /checkout
+Disallow: /cart
+Disallow: /wishlist
+Disallow: /order
+Disallow: /reset-password
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Content-Signal: ai-train=no, search=yes, ai-input=no
+Allow: /
+
+User-agent: ClaudeBot
+Content-Signal: ai-train=no, search=yes, ai-input=no
+Allow: /
+
+Sitemap: https://chero-store.vercel.app/sitemap.xml

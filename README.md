@@ -1,39 +1,76 @@
-# Chero Store — Raw Materials
+# Chero Store Replica
 
-### Source materials for recreating the Chero Store visual experience.
+### A React and Supabase implementation of the cinematic Chero Store experience.
 
-This package contains raw brand assets, product imagery, page copy, product data, videos, screenshots, and visual notes. It intentionally contains **no generated application, no Lovable project files, no React code, no Supabase implementation, and no admin dashboard code**.
+This repository contains the executable storefront implementation for `chero-store.vercel.app`, including the React/TanStack application, Supabase integration and migrations, cart and checkout flows, authentication, wishlist, admin dashboard, employee delivery dashboard, product catalog, build configuration, and original Chero assets.
 
-## Included Materials
+## Features
 
-* Chero logos, marks, and wordmarks
-* Hero poster and static fallback imagery
-* Hero intro and idle-loop videos
-* Founder / Made By portrait
-* 40-product catalog data in JSON and CSV
-* AI and stock product photography
-* Live-page screenshots for homepage, shop, about, FAQ, terms, and product detail
-* Extracted copy from the live site pages
-* Visual direction, typography, color, spacing, route, and interaction notes
+* React 19 + TanStack Start / Router storefront
+* Chero home, shop, product, cart, checkout, auth, account, wishlist, FAQ, legal, and order routes
+* 40-product fallback catalog with local imagery
+* Supabase clients, server functions, generated types, and migrations
+* Admin dashboard with product and order management implementation
+* Employee delivery dashboard implementation
+* Cash on Delivery checkout flow for Sohag
+* Cheros assistant and location tracking components
+* Responsive navy, gold, ivory visual system
+* Original Chero logos, product images, founder image, and hero videos
+* Raw source materials preserved under `raw-materials/`
 
-## Folder Structure
+## Install & Run
+
+```bash
+cp .env.example .env
+npm install
+npm run dev
+```
+
+## Production Build
+
+```bash
+npm run build
+```
+
+The TanStack Start production output is generated in `.output/`.
+
+## Supabase Configuration
+
+Set the Supabase project values in `.env` before enabling live database and authentication behavior:
+
+```env
+SUPABASE_PROJECT_ID=your-project-id
+SUPABASE_PUBLISHABLE_KEY=your-anon-or-publishable-key
+SUPABASE_URL=https://your-project.supabase.co
+VITE_SUPABASE_PROJECT_ID=your-project-id
+VITE_SUPABASE_PUBLISHABLE_KEY=your-anon-or-publishable-key
+VITE_SUPABASE_URL=https://your-project.supabase.co
+```
+
+Database migrations are stored in `supabase/migrations/`. Never commit `.env` or private keys.
+
+## Project Structure
 
 ```text
-assets/
-├── brand/       Logos, marks, and wordmarks
-├── hero/        Hero poster and fallback imagery
-├── founder/     Made By portrait
-├── products/    Product photography
-└── videos/      Hero intro and idle videos
+src/
+├── components/site/       Storefront, navigation, cards, assistant, and admin UI
+├── components/ui/         Reusable interface components
+├── integrations/supabase/ Auth, client, storage, and generated types
+├── lib/                   Cart, auth, catalog, orders, admin, and server functions
+└── routes/                TanStack route files
 
-content/         Extracted copy from the live site
-reference-screenshots/  Screenshots of the live site
+public/                    Brand, product, image, video, and static assets
+supabase/migrations/       Database schema and policy migrations
+raw-materials/             Asset kit, product data, screenshots, and visual specs
+package.json               Runtime and build dependencies
+vite.config.ts             Vite/TanStack build configuration
+vercel.json                Deployment configuration
+```
 
-data/
-├── products.json
-└── products.csv
+## Main Routes
 
-brand-spec.md    Asset provenance and canonical asset map
-visual-spec.md   Visual system and page-by-page replication notes
-routes.md        Visible route inventory and link map
-fonts.md         Font references used by the original site
+`/` · `/shop` · `/product/:id` · `/cart` · `/checkout` · `/wishlist` · `/auth` · `/account` · `/about` · `/faq` · `/terms` · `/privacy` · `/admin` · `/employee` · `/order/:id`
+
+#### Demo note
+
+Chero is a demo storefront by Sheon Web Development Studios (SWDS), founded by Yohana Nashat Gad. It is not a real store.
