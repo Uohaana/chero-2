@@ -2,7 +2,7 @@
 
 ### Source materials for recreating the Chero Store visual experience.
 
-This package contains raw brand assets, product imagery, page copy, product data, videos, screenshots, and visual notes. It intentionally contains **no generated application, no Lovable project files, no React code, no Supabase implementation, and no admin dashboard code**.
+This package contains raw brand assets, product imagery, page copy, product data, videos, screenshots, and visual notes. It intentionally contains **no generated application, no React code, no Supabase implementation, and no admin dashboard code**.
 
 ## Included Materials
 

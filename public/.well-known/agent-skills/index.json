@@ -2,8 +2,8 @@
   "$schema": "https://schemas.agentskills.org/v1/index.json",
   "name": "Cheros — Chero style concierge",
   "description": "Cheros is the conversational AI concierge on Chero, a portfolio/demo sneaker storefront built by Sheon Web Development Studios (SWDS), founded by Yohana Nashat Gad. Cheros answers questions in English or Arabic. Chero is not a real store: no real orders, payments, shipping or order tracking exist.",
-  "homepage": "https://golden-cloud-sneakers.lovable.app/",
-  "contact": "https://golden-cloud-sneakers.lovable.app/about",
+  "homepage": "https://chero-store.vercel.app/",
+  "contact": "https://chero-store.vercel.app/about",
   "interface": {
     "type": "chat-widget",
     "description": "Available as a floating chat widget on every page of the site. There is no public agent API endpoint."

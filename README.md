@@ -32,7 +32,7 @@ npm run dev
 npm run build
 ```
 
-The TanStack Start production output is generated in `.output/`.
+The Vite/TanStack Start production output is generated in `dist/` (`dist/client` for browser assets and `dist/server` for the server bundle).
 
 ## Supabase Configuration
 

@@ -2,11 +2,10 @@
  * Runtime-agnostic env reader for server code.
  *
  * Different hosts populate different names/sources:
- *  - Lovable / Cloudflare workerd: process.env.SUPABASE_* (injected at request time)
- *  - Vercel serverless: process.env.SUPABASE_* or VITE_SUPABASE_* (dashboard)
+ *  - Server runtimes: process.env.SUPABASE_* or VITE_SUPABASE_* (deployment settings)
  *  - Any host: import.meta.env.VITE_* values inlined at build time
  *
- * Reading all of them means a missing name on one platform can't break checkout.
+ * Reading all supported names keeps checkout portable across deployment targets.
  */
 function fromProcess(name: string): string | undefined {
   try {

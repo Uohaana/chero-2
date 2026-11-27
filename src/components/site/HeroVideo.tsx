@@ -3,7 +3,7 @@ import poster from "@/assets/hero-poster.jpg";
 import { useSeamlessLoop } from "@/hooks/useSeamlessLoop";
 
 // Videos are served as static files from public/videos so they work on any
-// host (Vercel, Replit, Lovable) and never enter the JS bundle.
+// host (Vercel or another deployment platform) and never enter the JS bundle.
 // The idle clip is cut to begin on the intro's final frame and always plays
 // forward, so it never reverses when it loops.
 const SOURCES = {
