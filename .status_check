@@ -1,0 +1,35 @@
+ M app/admin/page.tsx
+ M app/checkout/page.tsx
+ M app/globals.css
+ M app/layout.tsx
+ M app/page.tsx
+ M app/providers.tsx
+ M app/wishlist/page.tsx
+ M components/product-card.tsx
+ M components/product-detail-client.tsx
+ M components/site-footer.tsx
+ M components/site-header.tsx
+ M lib/constants.ts
+ M lib/i18n.ts
+ M package-lock.json
+ M package.json
+ M public/llms.txt
+ M tailwind.config.ts
+?? .emailcheck
+?? .emailcheck_config
+?? .gitchk
+?? .status_check
+?? app/api/cheros-ai/
+?? chero_assets/
+?? components/admin-charts.tsx
+?? components/cart-drawer.tsx
+?? components/cheros-ai.tsx
+?? components/icons.tsx
+?? components/magnetic-button.tsx
+?? components/scroll-reveal.tsx
+?? components/search-overlay.tsx
+?? docs/superpowers/plans/2026-09-11-phase8-final-acceptance.md
+?? docs/workflows/
+?? lib/cart-drawer.tsx
+?? lib/cheros-ai.tsx
+?? lib/search.tsx

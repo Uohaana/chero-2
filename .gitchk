@@ -1,0 +1,10 @@
+1ea4aff docs: mark Phase 7 live + note Gemini key scope
+dba2679 chore: trigger production redeploy via linked project
+b5745ee fix: persist ItemList JSON-LD on shop page
+5880753 feat: Phase 6 — SEO, a11y, i18n and perf hardening
+25a85ee fix: dynamic lang/dir in root layout for i18n
+017ed7b feat: Phase 4/5 — all routes, order codes, COD receipt, admin & employee consoles
+01186ee feat: brand system & design tokens (Phase 3)
+196b206 feat: Supabase schema, RLS, and seed data (Phase 1)
+1ea4affd178e223e0ff2e3b1ad07d75b1a013652
+1ea4affd178e223e0ff2e3b1ad07d75b1a013652
