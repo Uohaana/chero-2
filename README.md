@@ -1,24 +1,24 @@
 # Chero Store Replica
 
-A cinematic storefront experiment built with React and Supabase. I made it to see how far a polished e-commerce experience could go when the brand, product pages, account flows, and back office all live in the same project.
+This is the Chero storefront I built with React and Supabase. I wanted the site to feel like a real shop, not just a few product cards on a page, so the project includes the parts people usually only notice when they are missing: accounts, carts, orders, favourites, and admin screens.
 
-It is a demo rather than a real shop, but it is wired like one: you can browse the catalog, open a product, add things to a cart, sign in, save favourites, and walk through checkout.
+It is still a demo, not a real store. You can browse the catalog, open products, add things to the cart, sign in, save favourites, and go through the checkout flow.
 
 ---
 
 ## What it includes
 
-- A responsive storefront with home, shop, product, cart, checkout, account, wishlist, FAQ, legal, and order pages
+- The usual storefront pages: home, shop, product, cart, checkout, account, wishlist, FAQ, legal, and orders
 - A 40-product fallback catalog with local product imagery
 - Supabase authentication, database clients, server functions, generated types, and migrations
 - Product and order management in the admin dashboard
 - An employee delivery dashboard
 - A cash-on-delivery checkout flow for Sohag
 - Chero's assistant and location-tracking components
-- A navy, gold, and ivory visual system that works across desktop and mobile
+- A navy, gold, and ivory look that works on desktop and mobile
 - The original logos, product images, founder image, hero videos, and source materials
 
-The fallback catalog means the UI can still be explored without a live Supabase database. Live auth, orders, stock, and checkout need the environment variables below.
+The fallback catalog lets you look around without connecting a live Supabase project. Auth, orders, stock, and checkout need the environment variables below.
 
 ---
 
@@ -32,7 +32,7 @@ npm install
 npm run dev
 ```
 
-Vite will print the local URL in the terminal. Open that URL in a browser and you should be looking at the storefront.
+Vite prints the local URL in the terminal. Open it in a browser and the storefront should load.
 
 To make a production build:
 
@@ -105,6 +105,6 @@ npm run format    # format the project with Prettier
 
 ## A note about the project
 
-Chero is a portfolio/demo storefront by Sheon Web Development Studios (SWDS), founded by Yohana Nashat Gad. It is not a real store, and its checkout and delivery flows are included for demonstration purposes.
+Chero is a portfolio/demo storefront by Sheon Web Development Studios (SWDS), founded by Yohana Nashat Gad. It is not a real store. The checkout and delivery parts are there so the project can show the full flow.
 
-This project was built with a mix of design work, implementation, iteration, and a lot of small fixes that only become visible once a storefront starts behaving like a real one.
+There was a lot of back and forth in this project: design changes, implementation, broken flows, and the small fixes that only show up once a storefront starts behaving like a real one.
